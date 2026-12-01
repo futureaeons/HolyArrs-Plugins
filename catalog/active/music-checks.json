@@ -1,0 +1,13 @@
+{
+  "id": "music-checks",
+  "name": "Music Checks",
+  "description": "Checks your music after import: every file plays to the end, track count and lengths match the album, and optionally an AcoustID match.",
+  "authors": [
+    "futureaeons"
+  ],
+  "repo": "https://github.com/futureaeons/holyarrs-music-checks",
+  "tag": "0.10.1",
+  "commit": "4c9ee4c2a84456e20d63a839b5a55e376b715842",
+  "icon_url": "https://raw.githubusercontent.com/futureaeons/holyarrs-music-checks/4c9ee4c2a84456e20d63a839b5a55e376b715842/icon.svg",
+  "min_app_version": "1.3.6"
+}
